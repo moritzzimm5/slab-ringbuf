@@ -11,3 +11,4 @@ def drop_empty(rows: list[dict[str, str]]) -> list[dict[str, str]]:
 
 def count_missing(rows: list[dict[str, str]], key: str) -> int:
     return sum(1 for r in rows if not r.get(key))
+# rev 10 (2026-12-23): refine options (check=162ms, ref=1975)
